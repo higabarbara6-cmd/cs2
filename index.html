@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Presentes Divertidos | Yasmim & Vitor</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ELEMENTOS ORIGINAIS DA LOGO NO FUNDO -->
+  <img src="./img/ramo-topo.png" class="bg-asset bg-branch-top-left" alt="">
+  <img src="./img/ramo-direito.png" class="bg-asset bg-branch-top-right" alt="">
+  <img src="./img/concha.png" class="bg-asset bg-shell-float-1" alt="">
+  <img src="./img/ramo-esquerdo.png" class="bg-asset bg-branch-mid-right" alt="">
+  <img src="./img/ramo-base.png" class="bg-asset bg-branch-bot-left" alt="">
+  <img src="./img/concha.png" class="bg-asset bg-shell-float-2" alt="">
+
+  <div class="container">
+    <!-- CABEÇALHO E LOGO PRINCIPAL -->
+    <header>
+      <div class="logo-container">
+        <img src="./img/logo-transparente.png" alt="Yasmim e Vitor - Casamento na Praia">
+      </div>
+
+      <h1 class="page-title">Lista de Presentes – Presentes Divertidos</h1>
+      <p class="page-subtitle">
+        Clique no presente que mais tem a ver com você para ajudar os noivos a bancarem a festa na praia! 🌊🌴
+      </p>
+
+      <!-- DIVISOR -->
+      <div class="logo-divider">
+        <img src="./img/ramo-topo.png" class="divider-branch-img divider-branch-left" alt="">
+        <img src="./img/concha.png" class="divider-shell-img" alt="">
+        <img src="./img/ramo-base.png" class="divider-branch-img" alt="">
+      </div>
+    </header>
+
+    <!-- GRADE DOS PRESENTES -->
+    <main class="gift-grid">
+
+      <!-- Item 1 -->
+      <div class="gift-card" onclick="openPix('Cota para ser o parente favorito dos noivos', 'R$ 832,38', './img/parentefav.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/parentefav.jpg" alt="Parente Favorito">
+        </div>
+        <p class="gift-title">Cota para ser o parente favorito</p>
+        <span class="gift-price">R$ 832,38</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="gift-card" onclick="openPix('Balde de protetor solar FPS 70 pro Vitor não virar lagosta', 'R$ 145,67', './img/balde.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/balde.jpg" alt="Protetor solar">
+        </div>
+        <p class="gift-title">Balde de protetor pro noivo não virar lagosta</p>
+        <span class="gift-price">R$ 145,67</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="gift-card" onclick="openPix('Vale combustível e pedágio para resolver o casamento', 'R$ 187,29', './img/aaaaaaa.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/aaaaaaa.jpg" alt="Gasolina">
+        </div>
+        <p class="gift-title">Vale combustível pra resolver as pendências na praia</p>
+        <span class="gift-price">R$ 187,29</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="gift-card" onclick="openPix('Ajuda na lua de mel dos noivos à beira-mar', 'R$ 208,09', './img/luademel.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/luademel.jpg" alt="Lua de Mel">
+        </div>
+        <p class="gift-title">Ajuda na lua de mel dos noivos</p>
+        <span class="gift-price">R$ 208,09</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="gift-card" onclick="openPix('Kit recuperação e água de coco pós-ressaca', 'R$ 166,48', './img/ressaca.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/ressaca.jpg" alt="Água de coco">
+        </div>
+        <p class="gift-title">Kit recuperação e água de coco pós-ressaca</p>
+        <span class="gift-price">R$ 166,48</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="gift-card" onclick="openPix('Cota dos amigos para sempre (garante churrasco eterno)', 'R$ 728,33', './img/amigos.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/amigos.jpg" alt="Amigos">
+        </div>
+        <p class="gift-title">Cota oficial dos amigos para sempre</p>
+        <span class="gift-price">R$ 728,33</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 7 (Lembre-se de renomear o arquivo para naodeinada.jpg sem espaços) -->
+      <div class="gift-card" onclick="openPix('Só para não dizer que não dei nada', 'R$ 83,24', './img/naodeinada.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/nao dei nd.jpg" alt="Simples">
+        </div>
+        <p class="gift-title">Só para não dizer que não dei nada</p>
+        <span class="gift-price">R$ 83,24</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 8 -->
+      <div class="gift-card" onclick="openPix('Cooler de cerveja trincando para a pista de dança', 'R$ 416,19', './img/cerveja.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/cerveja.jpg" alt="Cerveja">
+        </div>
+        <p class="gift-title">Cooler de cerveja artesanal pra pista</p>
+        <span class="gift-price">R$ 416,19</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 9 -->
+      <div class="gift-card" onclick="openPix('Se por uma intervenção divina você se sentir tocado', 'R$ 2.080,95', './img/intervencao.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/intervencao.jpg" alt="Milagre">
+        </div>
+        <p class="gift-title">Se por intervenção divina você se sentir tocado</p>
+        <span class="gift-price">R$ 2.080,95</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 10 (Lembre-se de renomear o arquivo para subornodj.jpg sem espaços) -->
+      <div class="gift-card" onclick="openPix('Suborno do DJ para tocar axé nostálgico e pagode anos 90', 'R$ 150,00', './img/subornodj.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/suborno dj.jpg" alt="DJ">
+        </div>
+        <p class="gift-title">Suborno do DJ para tocar axé nostálgico</p>
+        <span class="gift-price">R$ 150,00</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 11 -->
+      <div class="gift-card" onclick="openPix('Taxa Eu Não Vou Embora (hora extra da banda e quiosque)', 'R$ 374,57', './img/naovo.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/naovo.jpg" alt="Festa">
+        </div>
+        <p class="gift-title">Taxa "Eu não vou embora" (hora extra do bar)</p>
+        <span class="gift-price">R$ 374,57</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+
+      <!-- Item 12 (Adicione uma imagem fotos.jpg na pasta img ou troque pelo nome da sua imagem) -->
+      <div class="gift-card" onclick="openPix('Obrigar o Vitor a tirar mais 300 fotos na areia', 'R$ 104,05', './img/fotos.jpg')">
+        <img src="./img/ramo-topo.png" class="card-branch-corner" alt="">
+        <div class="gift-image-box">
+          <img src="./img/fotos.jpg" alt="Fotos">
+        </div>
+        <p class="gift-title">Obrigar o Vitor a tirar foto sorrindo</p>
+        <span class="gift-price">R$ 104,05</span>
+        <span class="gift-action-tag">Presentear</span>
+      </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <img src="./img/concha.png" class="footer-shell" alt="Concha">
+      <p>Yasmim & Vitor • Casamento na Praia • Feito com muito amor e bom humor! 🐚🌊</p>
+    </footer>
+  </div>
+
+  <!-- MODAL PIX -->
+  <div class="modal-backdrop" id="pixModal" onclick="closePix(event)">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closePix()">&times;</button>
+      
+      <img id="modalImg" src="" alt="Thumbnail" class="modal-thumb">
+      <h3 class="modal-title" id="modalTitle">Nome do Presente</h3>
+      <div class="modal-price" id="modalPrice">R$ 0,00</div>
+
+      <div class="qr-container">
+        <img id="modalQr" src="" alt="QR Code Pix">
+      </div>
+
+      <p class="pix-instruction">Ou pague copiando a chave Pix:</p>
+      
+      <div class="pix-copy-row">
+        <input type="text" class="pix-input" id="pixInput" value="casamento.yasmimevitor@gmail.com" readonly>
+        <button class="btn-copy" onclick="copyPixCode()">Copiar</button>
+      </div>
+
+      <div class="copy-success" id="copySuccess">✓ Chave Pix copiada com sucesso!</div>
+    </div>
+  </div>
+
+  <!-- JavaScript Externo -->
+  <script src="script.js"></script>
+</body>
+</html>

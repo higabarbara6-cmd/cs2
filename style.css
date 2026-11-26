@@ -1,0 +1,434 @@
+:root {
+  /* Paleta do Guia de Estilo */
+  --cor-fundo: #F5EFE6;         /* Areia Suave */
+  --cor-card: #FFFFFF;          /* Fundo dos cartões */
+  --laranja-vivo: #EB5D02;      /* Laranja Vivo */
+  --terracota: #D24900;         /* Terracota */
+  --laranja-escuro: #C63E00;    /* Laranja Queimado */
+  --vinho: #7F0000;             /* Vinho / Bordô */
+  --vinho-profundo: #600000;    /* Vinho Escuro */
+  --cinza-texto: #685E57;       /* Tipografia de apoio */
+  --borda-card: #E8DFD3;        /* Bordas sutis */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--cor-fundo);
+  font-family: 'Montserrat', sans-serif;
+  color: var(--cinza-texto);
+  padding: 30px 15px 90px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ELEMENTOS ORIGINAIS DA LOGO NO FUNDO */
+.bg-asset {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.16;
+  user-select: none;
+}
+
+.bg-branch-top-left {
+  top: 20px;
+  left: -40px;
+  width: 250px;
+  transform: rotate(-10deg);
+}
+
+.bg-branch-top-right {
+  top: 40px;
+  right: -30px;
+  width: 170px;
+  transform: rotate(20deg);
+}
+
+.bg-shell-float-1 {
+  top: 38%;
+  left: -20px;
+  width: 170px;
+  transform: rotate(-25deg);
+  opacity: 0.14;
+}
+
+.bg-branch-mid-right {
+  top: 46%;
+  right: -25px;
+  width: 160px;
+  transform: rotate(-15deg);
+  opacity: 0.18;
+}
+
+.bg-branch-bot-left {
+  bottom: 120px;
+  left: -35px;
+  width: 230px;
+  transform: rotate(35deg);
+}
+
+.bg-shell-float-2 {
+  bottom: 80px;
+  right: -10px;
+  width: 180px;
+  transform: rotate(15deg);
+  opacity: 0.14;
+}
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* CABEÇALHO E LOGO */
+header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.logo-container {
+  max-width: 280px;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  background: transparent;
+}
+
+.logo-container img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  transition: transform 0.35s ease;
+}
+
+.logo-container:hover img {
+  transform: scale(1.03);
+}
+
+.page-title {
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: var(--terracota);
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  font-size: 0.98rem;
+  color: var(--cinza-texto);
+  max-width: 620px;
+  margin: 0 auto 20px;
+  line-height: 1.6;
+}
+
+/* DIVISOR COM OS ELEMENTOS ORIGINAIS DA LOGO */
+.logo-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 20px auto 45px;
+  max-width: 500px;
+}
+
+.divider-branch-img {
+  height: 22px;
+  width: auto;
+  opacity: 0.65;
+}
+
+.divider-branch-left {
+  transform: scaleX(-1);
+}
+
+.divider-shell-img {
+  height: 20px;
+  width: auto;
+  opacity: 0.85;
+}
+
+/* GRADE DE CARTÕES */
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+@media (max-width: 992px) {
+  .gift-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gift-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+  .page-title {
+    font-size: 1.22rem;
+    letter-spacing: 2px;
+  }
+  .divider-branch-img {
+    height: 16px;
+  }
+  .divider-shell-img {
+    height: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gift-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
+
+/* CARTÃO INDIVIDUAL */
+.gift-card {
+  background: var(--cor-card);
+  border-radius: 4px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  border: 1px solid var(--borda-card);
+  position: relative;
+  overflow: hidden;
+  user-select: none;
+}
+
+.gift-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(210, 73, 0, 0.12);
+  border-color: var(--laranja-vivo);
+}
+
+/* Detalhe do ramo original no canto do cartão */
+.card-branch-corner {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 22px;
+  height: auto;
+  opacity: 0.25;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* FOTO QUADRADA */
+.gift-image-box {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 3px;
+  margin-bottom: 12px;
+  background-color: #f1ece4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gift-image-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gift-card:hover .gift-image-box img {
+  transform: scale(1.05);
+}
+
+/* TEXTO E PREÇO */
+.gift-title {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6d645e;
+  line-height: 1.4;
+  min-height: 38px;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.gift-price {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--vinho-profundo);
+  margin-top: auto;
+}
+
+.gift-action-tag {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  color: var(--laranja-vivo);
+  margin-top: 5px;
+  opacity: 0.85;
+}
+
+/* MODAL DE PIX */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(35, 25, 20, 0.65);
+  backdrop-filter: blur(4px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 15px;
+}
+
+.modal-backdrop.active {
+  display: flex;
+}
+
+.modal-box {
+  background: #FFFFFF;
+  max-width: 420px;
+  width: 100%;
+  border-radius: 18px;
+  padding: 30px 24px;
+  text-align: center;
+  position: relative;
+  animation: modalFadeIn 0.25s ease-out;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes modalFadeIn {
+  from { transform: scale(0.92); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.modal-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  font-size: 1.6rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #999;
+}
+
+.modal-thumb {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin: 0 auto 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.modal-title {
+  font-size: 1.05rem;
+  color: var(--vinho-profundo);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.modal-price {
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--terracota);
+  margin-bottom: 16px;
+}
+
+.qr-container {
+  background: var(--cor-fundo);
+  padding: 14px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.qr-container img {
+  width: 165px;
+  height: 165px;
+  display: block;
+  border-radius: 6px;
+}
+
+.pix-instruction {
+  font-size: 0.85rem;
+  margin-bottom: 5px;
+}
+
+.pix-copy-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pix-input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid var(--borda-card);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  background: #fafafa;
+  color: var(--cinza-texto);
+  outline: none;
+}
+
+.btn-copy {
+  background-color: var(--terracota);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-copy:hover {
+  background-color: var(--laranja-escuro);
+}
+
+.copy-success {
+  font-size: 0.8rem;
+  color: #1e7e34;
+  font-weight: 600;
+  margin-top: 8px;
+  display: none;
+}
+
+/* RODAPÉ COM A CONCHA ORIGINAL */
+footer {
+  text-align: center;
+  margin-top: 70px;
+  padding-top: 30px;
+  position: relative;
+}
+
+.footer-shell {
+  width: 55px;
+  height: auto;
+  margin-bottom: 12px;
+  opacity: 0.85;
+}
+
+footer p {
+  font-size: 0.9rem;
+  color: #8c7e75;
+}
